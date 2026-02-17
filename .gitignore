@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+
+# Data (never commit real patient data)
+data/*.csv
+data/*.xlsx
+data/*.json
+!data/sample_data.csv
+
+# Results (generated on run)
+results/*.png
+results/*.csv
+results/*.txt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
+
+# Model weights
+*.pt
+*.pth
+*.pkl
